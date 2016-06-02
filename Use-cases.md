@@ -11,6 +11,7 @@ These build events sourced from this connector can be used to derive the followi
    - Cycle times of deployments
    - Build times
    - Build statuses
+
 ## Portfolio demographics enabling consolidation opportunities thus reducing technical debt
     - Diversity of technology stack (versions, libraries etc.)
     - Diversity of source control systems
@@ -26,13 +27,16 @@ These build events sourced from this connector can be used to derive the followi
     - Diversity of build infrastructure deployments
         - Number of Masters, Build Agents and Executors
     - Which teams have higher turnover?
+
 ## Enterprise wide Release Health Scorecards
     - Trends on bugs
     - Trends on security checks
+
 ## Cost saving opportunities
     - Is Jenkins usage growing?
     - Proper reuse of existing infrastructure across business units an teams
     - Data driven forecasting of future infrastructural needs
+
 ## Other
     - Plug-ins being used in Jenkins
     - Etc.
